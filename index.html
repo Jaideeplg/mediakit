@@ -3,55 +3,118 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jaideep - Media Kit</title>
+<title>Jaideep — Media Kit | Travel • Trails • Cafes • Tech</title>
+<meta name="description" content="Jaideep @ft._.jd — Pune ↔ Kerala travel, trails, cafes and tech creator. Media kit, stats, recent collabs and pricing.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  *{margin:0;padding:0;box-sizing:border-box;font-family:-apple-system,'Segoe UI',Roboto,sans-serif}
-  body{background:linear-gradient(160deg,#0f172a,#1e293b);color:#f8fafc;min-height:100vh;padding:32px 18px}
-  .wrap{max-width:640px;margin:0 auto}
-  h1{font-size:2rem} .handle{color:#38bdf8;font-weight:600}
-  .tag{color:#cbd5e1;margin:10px 0 4px;line-height:1.5}
-  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:24px 0}
-  .stat{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;text-align:center}
-  .stat b{font-size:1.5rem;display:block;color:#38bdf8}
-  .stat span{font-size:.82rem;color:#94a3b8}
-  h2{margin:28px 0 12px;font-size:1.2rem}
-  .card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px;margin-bottom:12px}
-  .card b{display:block;margin-bottom:4px}
-  .card p{color:#cbd5e1;font-size:.92rem;line-height:1.5}
-  .price{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  :root{--bg:#0b0f0e;--card:rgba(255,255,255,.045);--line:rgba(255,255,255,.09);--gold:#d4af6a;--gold2:#f0d9a8;--txt:#f5f1e8;--mut:#a8a29a;--green:#7fb069}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:radial-gradient(900px 500px at 80% -10%,rgba(212,175,106,.16),transparent 60%),radial-gradient(700px 500px at -10% 30%,rgba(127,176,105,.12),transparent 60%),var(--bg);color:var(--txt);font-family:Inter,-apple-system,sans-serif;min-height:100vh;padding:48px 20px 40px}
+  .wrap{max-width:680px;margin:0 auto}
+  .eyebrow{letter-spacing:.28em;text-transform:uppercase;font-size:.68rem;color:var(--gold);font-weight:700}
+  h1{font-family:Fraunces,serif;font-size:clamp(2.6rem,9vw,4rem);line-height:1.02;margin:14px 0 6px;font-weight:700}
+  h1 em{color:var(--gold);font-style:italic}
+  .handle{color:var(--mut);font-size:1rem}
+  .handle a{color:var(--gold2);text-decoration:none;font-weight:600}
+  .lede{color:#d6d0c4;line-height:1.7;margin:20px 0 6px;font-size:1.02rem}
+  .pillars{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 6px}
+  .pill{border:1px solid var(--line);background:var(--card);padding:8px 14px;border-radius:999px;font-size:.85rem;color:#e8e2d4}
+  .pill b{color:var(--gold)}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:30px 0 8px}
+  @media(max-width:560px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 10px;text-align:center;backdrop-filter:blur(6px)}
+  .stat b{font-family:Fraunces,serif;font-size:1.55rem;display:block;color:var(--gold2)}
+  .stat span{font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mut)}
+  h2{font-family:Fraunces,serif;font-size:1.5rem;margin:40px 0 6px}
+  h2+.sub{color:var(--mut);font-size:.92rem;margin-bottom:16px;line-height:1.6}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;margin-bottom:12px}
+  .card .k{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;color:var(--green);font-weight:700}
+  .card h3{font-size:1.08rem;margin:6px 0 6px}
+  .card p{color:#cfc9bb;line-height:1.65;font-size:.94rem}
+  .card .nums{margin-top:10px;color:var(--gold2);font-weight:600;font-size:.9rem}
+  .price{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:15px 0;border-bottom:1px solid var(--line)}
   .price:last-child{border:none}
-  .cta{display:block;text-align:center;background:#38bdf8;color:#0f172a;font-weight:700;padding:16px;border-radius:16px;text-decoration:none;margin-top:28px}
-  .foot{text-align:center;color:#64748b;font-size:.8rem;margin-top:18px}
+  .price .what{font-weight:600}
+  .price .what small{display:block;color:var(--mut);font-weight:400;margin-top:2px;line-height:1.5}
+  .price .amt{color:var(--gold2);font-weight:700;white-space:nowrap}
+  .why{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(max-width:560px){.why{grid-template-columns:1fr}}
+  .why .card{margin:0}
+  .cta{display:block;text-align:center;background:linear-gradient(135deg,var(--gold),#b98f45);color:#171310;font-weight:700;padding:18px;border-radius:18px;text-decoration:none;margin-top:36px;font-size:1.02rem;box-shadow:0 12px 32px rgba(212,175,106,.25)}
+  .cta2{display:block;text-align:center;border:1px solid var(--line);color:var(--txt);font-weight:600;padding:16px;border-radius:18px;text-decoration:none;margin-top:12px;background:var(--card)}
+  .foot{text-align:center;color:#6f6a60;font-size:.8rem;margin-top:26px;line-height:1.7}
+  .rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5;margin:36px 0 0}
 </style>
 </head>
 <body>
 <div class="wrap">
-  <h1>Jaideep <span class="handle">@ft._.jd</span></h1>
-  <p class="tag">Travel • Trails • Cafes • Tech 📍 Pune ↔ Kerala</p>
-  <p class="tag">Creator | Trekker | Storyteller — weekend getaways, stays, food and devotional places, told in my own voice.</p>
+  <p class="eyebrow">Media Kit · Open for Collaborations</p>
+  <h1>Jaideep<br><em>trails, stays &amp; stories.</em></h1>
+  <p class="handle"><a href="https://www.instagram.com/ft._.jd/">@ft._.jd</a> · Pune ↔ Kerala</p>
+  <p class="lede">I make honest, cinematic reels about weekend getaways, camping stays, cafes, devotional places and trails around Pune and Kerala — in my own voice, for an audience that actually plans trips from what they watch.</p>
+
+  <div class="pillars">
+    <span class="pill"><b>🏕️</b> Stays &amp; Camping</span>
+    <span class="pill"><b>🌄</b> Trails &amp; Treks</span>
+    <span class="pill"><b>☕</b> Cafes &amp; Food</span>
+    <span class="pill"><b>🙏</b> Devotional Places</span>
+    <span class="pill"><b>💻</b> Tech Life</span>
+  </div>
 
   <div class="stats">
-    <div class="stat"><b>2.4K+</b><span>IG Followers</span></div>
-    <div class="stat"><b>7.1K+</b><span>Views on top reel</span></div>
+    <div class="stat"><b>2.4K+</b><span>Followers</span></div>
+    <div class="stat"><b>7.1K+</b><span>Top Reel Views</span></div>
     <div class="stat"><b>6–8%</b><span>Engagement</span></div>
     <div class="stat"><b>18–28</b><span>Audience Age</span></div>
   </div>
 
   <h2>Recent work</h2>
-  <div class="card"><b>Palani devotional reel</b><p>7,100+ views and 995 likes, 92% of views from non-followers — my strongest organic reel.</p></div>
-  <div class="card"><b>Aufside Millennium, Wakad — NYE collab</b><p>Collab reel + post promoting their New Year's Eve event: unlimited food and drinks, DJ all night. Couple pass ₹5,000 / stag ₹3,000.</p></div>
-  <div class="card"><b>Pune cafes, food and stays</b><p>Ongoing series covering cafes, restaurants, camping sites and weekend stays around Pune.</p></div>
+  <p class="sub">Organic reach first, brand-safe always. A few highlights brands usually ask about:</p>
 
-  <h2>Services &amp; pricing</h2>
   <div class="card">
-    <div class="price"><span>Reel (30–45s)</span><b>₹2,500–₹4,000</b></div>
-    <div class="price"><span>Reel + Collab Post</span><b>₹3,500–₹5,000</b></div>
-    <div class="price"><span>Story Set (3x)</span><b>₹800–₹1,200</b></div>
-    <div class="price"><span>Stay / travel collab</span><b>Paid + complimentary stay</b></div>
+    <p class="k">Devotional Travel</p>
+    <h3>Palani — the climb that fixes you</h3>
+    <p>A 12-second devotional reel that travelled far beyond my followers and kept growing for days.</p>
+    <p class="nums">7,100+ views · 995 likes · 92% non-follower views</p>
   </div>
 
+  <div class="card">
+    <p class="k">Brand Collaboration</p>
+    <h3>Aufside Millennium, Wakad — NYE collab</h3>
+    <p>Collab reel + post promoting their New Year's Eve event — unlimited food and drinks, DJ all night, passes sold through the reel. Shot on location, edited end to end.</p>
+    <p class="nums">Couple pass ₹5,000 · Stag pass ₹3,000 · Shares climbing from day one</p>
+  </div>
+
+  <div class="card">
+    <p class="k">Food &amp; Cafes</p>
+    <h3>Pune cafe and food series</h3>
+    <p>Personal, honest cafe and food content from across Pune — the format my audience saves and shares with their weekend group.</p>
+    <p class="nums">985 views in the first hours on the latest post</p>
+  </div>
+
+  <h2>Why brands work with me</h2>
+  <p class="sub">Small audience, right audience — Pune and Kerala travellers who book weekend plans.</p>
+  <div class="why">
+    <div class="card"><h3>🎯 Niche-fit reach</h3><p>Travel, stays, cafes and trails — your property lands in front of people already planning their next getaway.</p></div>
+    <div class="card"><h3>🎬 End-to-end content</h3><p>Shoot, script, voiceover and edit handled by me. You approve, I post as a collab so it lives on both profiles.</p></div>
+    <div class="card"><h3>🗣️ My own voice</h3><p>No generic ad reads. Dry wit, real reactions — the reason my reels get shared to group chats.</p></div>
+    <div class="card"><h3>📍 Pune ↔ Kerala</h3><p>Two home bases, two audiences — Maharashtra weekend crowd and Kerala travellers in one creator.</p></div>
+  </div>
+
+  <h2>Services &amp; pricing</h2>
+  <p class="sub">Transparent pricing. Custom packages for stays and multi-reel campaigns on request.</p>
+  <div class="card">
+    <div class="price"><span class="what">Reel (30–45s)<small>Shot, scripted and edited, posted to my profile</small></span><span class="amt">₹2,500–₹4,000</span></div>
+    <div class="price"><span class="what">Reel + Collab Post<small>Reel plus a photo post, shared as collab on both profiles</small></span><span class="amt">₹3,500–₹5,000</span></div>
+    <div class="price"><span class="what">Story Set (3x)<small>Three stories with polls, links and booking push</small></span><span class="amt">₹800–₹1,200</span></div>
+    <div class="price"><span class="what">Stay / Travel Collab<small>Camping, resorts, villas and homestays around Pune &amp; Kerala</small></span><span class="amt">Paid + complimentary stay</span></div>
+  </div>
+
+  <div class="rule"></div>
   <a class="cta" href="https://www.instagram.com/ft._.jd/">DM on Instagram → @ft._.jd</a>
-  <p class="foot">Email: jaideeplg@gmail.com • Open for collabs</p>
+  <a class="cta2" href="mailto:jaideeplg@gmail.com">Email → jaideeplg@gmail.com</a>
+  <p class="foot">Jaideep · Pune ↔ Kerala · Travel • Trails • Cafes • Tech<br>Stats updated December 2026</p>
 </div>
 </body>
 </html>
