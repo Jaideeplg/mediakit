@@ -44,6 +44,17 @@
   .cta{display:block;text-align:center;background:linear-gradient(135deg,var(--gold),#b98f45);color:#171310;font-weight:700;padding:18px;border-radius:18px;text-decoration:none;margin-top:36px;font-size:1.02rem;box-shadow:0 12px 32px rgba(212,175,106,.25)}
   .cta2{display:block;text-align:center;border:1px solid var(--line);color:var(--txt);font-weight:600;padding:16px;border-radius:18px;text-decoration:none;margin-top:12px;background:var(--card)}
   .foot{text-align:center;color:#6f6a60;font-size:.8rem;margin-top:26px;line-height:1.7}
+  .paths{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 4px}
+  @media(max-width:560px){.paths{grid-template-columns:1fr}}
+  .path{display:block;text-decoration:none;border-radius:20px;padding:22px;border:1px solid var(--line)}
+  .path.viewer{background:linear-gradient(150deg,rgba(127,176,105,.22),rgba(255,255,255,.04))}
+  .path.brand{background:linear-gradient(150deg,rgba(212,175,106,.25),rgba(255,255,255,.04))}
+  .path .k{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:var(--gold2)}
+  .path h3{color:var(--txt);font-size:1.15rem;margin:8px 0 6px;font-family:Fraunces,serif}
+  .path p{color:#cfc9bb;font-size:.92rem;line-height:1.6}
+  .path .go{margin-top:12px;font-weight:700;color:var(--gold2);font-size:.92rem}
+  .deal{display:flex;justify-content:space-between;align-items:center;gap:14px}
+  .deal a{color:#171310;background:linear-gradient(135deg,var(--gold),#b98f45);font-weight:700;text-decoration:none;padding:10px 16px;border-radius:12px;white-space:nowrap;font-size:.9rem}
   .rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5;margin:36px 0 0}
 </style>
 </head>
@@ -62,6 +73,31 @@
     <span class="pill"><b>💻</b> Tech Life</span>
   </div>
 
+  <div class="paths">
+    <a class="path viewer" href="#deals">
+      <p class="k">For Viewers</p>
+      <h3>🎟️ Promo links &amp; deals</h3>
+      <p>Discounts, passes and booking links from places I feature — grab them before they sell out.</p>
+      <p class="go">See current deals →</p>
+    </a>
+    <a class="path brand" href="#brands">
+      <p class="k">For Brands</p>
+      <h3>🤝 Collaborate with me</h3>
+      <p>Stays, cafes, restaurants and travel brands — stats, recent work and pricing for paid collabs.</p>
+      <p class="go">See media kit →</p>
+    </a>
+  </div>
+
+  <h2 id="deals">🎟️ Promo links for viewers</h2>
+  <p class="sub">Live offers from my collabs. Book through these links so the brands know you came from me.</p>
+  <div class="card deal">
+    <div><h3>Aufside Millennium, Wakad — NYE</h3><p>31st Dec · Unlimited food + drinks, DJ all night<br>Couple pass ₹5,000 · Stag pass ₹3,000</p></div>
+    <a href="https://www.instagram.com/ft._.jd/">DM to book</a>
+  </div>
+  <div class="card"><p>More deals coming soon — follow <a href="https://www.instagram.com/ft._.jd/" style="color:var(--gold2)">@ft._.jd</a> so you don't miss the next one.</p></div>
+
+  <h2 id="brands">🤝 For brands</h2>
+  <p class="sub">Everything a brand needs to decide: audience, proof of work and transparent pricing.</p>
   <div class="stats">
     <div class="stat"><b>2.4K+</b><span>Followers</span></div>
     <div class="stat"><b>7.1K+</b><span>Top Reel Views</span></div>
