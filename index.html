@@ -60,6 +60,10 @@
   .path h3{color:var(--txt);font-size:1.15rem;margin:8px 0 6px;font-family:Fraunces,serif}
   .path p{color:#cfc9bb;font-size:.92rem;line-height:1.6}
   .path .go{margin-top:12px;font-weight:700;color:var(--gold2);font-size:.92rem}
+  .path ul{list-style:none;margin-top:12px;border-top:1px solid var(--line)}
+  .path li{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:.9rem;color:#e8e2d4}
+  .path li b{color:var(--gold2);white-space:nowrap;text-align:right}
+  .choose{margin-top:30px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;color:var(--mut);font-weight:700;text-align:center}
   .deal{display:flex;justify-content:space-between;align-items:center;gap:14px}
   .deal a{color:#171310;background:linear-gradient(135deg,var(--gold),#b98f45);font-weight:700;text-decoration:none;padding:10px 16px;border-radius:12px;white-space:nowrap;font-size:.9rem}
   .rule{height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);opacity:.5;margin:36px 0 0}
@@ -80,19 +84,32 @@
     <span class="pill"><b>💻</b> Tech Life</span>
   </div>
 
+  <p class="choose">Choose your path</p>
   <div class="paths">
-    <a class="path viewer" href="#deals">
-      <p class="k">For Viewers</p>
-      <h3>🎟️ Promo links &amp; deals</h3>
+    <div class="path viewer">
+      <p class="k">Option 1 · For Viewers</p>
+      <h3>🎟️ Deals &amp; booking links</h3>
       <p>Discounts, passes and booking links from places I feature — grab them before they sell out.</p>
-      <p class="go">See current deals →</p>
-    </a>
-    <a class="path brand" href="#brands">
-      <p class="k">For Brands</p>
+      <ul>
+        <li><span>Aufside NYE · Couple pass</span><b>₹5,000</b></li>
+        <li><span>Aufside NYE · Stag pass</span><b>₹3,000</b></li>
+      </ul>
+      <p class="go"><a href="https://link.district.in/DSTRKT/83rrzcy6" target="_blank" rel="noopener" style="color:var(--gold2);text-decoration:none">Book on District →</a></p>
+      <p class="go"><a href="#deals" style="color:var(--gold2);text-decoration:none">See all current deals ↓</a></p>
+    </div>
+    <div class="path brand">
+      <p class="k">Option 2 · For Brands / Collabs</p>
       <h3>🤝 Collaborate with me</h3>
-      <p>Stays, cafes, restaurants and travel brands — stats, recent work and pricing for paid collabs.</p>
-      <p class="go">See media kit →</p>
-    </a>
+      <p>Stays, cafes, restobars and travel brands — visible pricing, no DM needed to ask.</p>
+      <ul>
+        <li><span>Reel</span><b>₹2,500–4,000</b></li>
+        <li><span>Reel + Collab Post</span><b>₹3,500–5,000</b></li>
+        <li><span>Story Set</span><b>₹800–1,200</b></li>
+        <li><span>Stay / Travel Collab</span><b>Paid + complimentary stay</b></li>
+        <li><span>Barter Collab</span><b>Open to barter</b></li>
+      </ul>
+      <p class="go"><a href="#pricing" style="color:var(--gold2);text-decoration:none">Full pricing &amp; stats ↓</a></p>
+    </div>
   </div>
 
   <h2 id="deals">🎟️ Promo links for viewers</h2>
@@ -107,7 +124,7 @@
   <p class="sub">Everything a brand needs to decide: audience, proof of work and transparent pricing.</p>
   <div class="stats">
     <div class="stat"><b>2.4K+</b><span>Followers</span></div>
-    <div class="stat"><b>7.1K+</b><span>Top Reel Views</span></div>
+    <div class="stat"><b>7.9K+</b><span>Top Reel Views</span></div>
     <div class="stat"><b>6–8%</b><span>Engagement</span></div>
     <div class="stat"><b>18–28</b><span>Audience Age</span></div>
   </div>
@@ -119,7 +136,7 @@
     <p class="k">Devotional Travel</p>
     <h3>Palani — the climb that fixes you</h3>
     <p>A 12-second devotional reel that travelled far beyond my followers and kept growing for days.</p>
-    <p class="nums">7,100+ views · 995 likes · 92% non-follower views</p>
+    <p class="nums">7,991 views · 1,062 likes · 92% non-follower views</p>
   </div>
 
   <div class="card">
@@ -145,7 +162,7 @@
     <div class="card"><h3>📍 Pune ↔ Kerala</h3><p>Two home bases, two audiences — Maharashtra weekend crowd and Kerala travellers in one creator.</p></div>
   </div>
 
-  <h2>Services &amp; pricing</h2>
+  <h2 id="pricing">Collab pricing</h2>
   <p class="sub">Transparent pricing. Custom packages for stays and multi-reel campaigns on request.</p>
   <div class="card">
     <div class="price"><span class="what">Reel (30–45s)<small>Shot, scripted and edited, posted to my profile</small></span><span class="amt">₹2,500–₹4,000</span></div>
